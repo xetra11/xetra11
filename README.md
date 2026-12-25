@@ -33,6 +33,9 @@ If *King of Dragon Pass*, *Crusader Kings* and *Travian* had a slow, social, kno
 
 **Status:** in active development 🔨
 
+## Follow the progress
+Reddit: https://www.reddit.com/r/DonnervolkOnline/
+
 ---
 
 ## 🛠️ What I work with
